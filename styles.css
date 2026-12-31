@@ -1,0 +1,88 @@
+body {
+  background-color: rgb(182, 247, 241);
+}
+
+h1, h2, h3 {
+  color: #303030;
+  font-family: "Open Sans", sans-serif;
+  text-align: center;
+  margin: 10px auto;
+}
+
+p {
+  text-align: center;
+  margin: 10px auto;
+  line-height: 1.4;
+}
+
+div {
+  margin: 20px auto;
+}
+
+table {
+  border-collapse: collapse;
+  border: 2px solid #303030;
+  font-family: sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  margin: 0 auto;
+  width: 1080px;
+  height: 120px;
+  line-height: 1.4;
+  background-color: hsl(0, 0%, 100%);
+}
+
+caption {
+  caption-side: bottom;
+  padding: 10px;
+  font-weight: regular;
+}
+
+thead,
+tfoot {
+  background-color: rgb(77, 133, 207);
+  text-align: center;
+  color:white;
+}
+
+th,
+td {
+  border: 1px solid #303030;
+  padding: 10px 10px;
+  text-align: left;
+}
+
+/* This is a single-line comment
+tbody > tr:nth-of-type(even) {
+  background-color: rgb(225, 242, 243);
+}
+*/
+
+tfoot th {
+  text-align: center;
+}
+
+tfoot td {
+  font-weight: regular;
+  text-align: center;
+}
+
+.tagscenter {
+  text-align: center;
+}
+
+.tagdescription {
+  font-weight:500;
+}
+
+.tagsborder {
+  border-top: 2px solid #303030;
+}
+
+.bolded {
+  font-weight: bold;
+}
+
+br {
+  margin-bottom: 10px;
+}
